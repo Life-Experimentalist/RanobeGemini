@@ -319,3 +319,7 @@ Copyright 2025 VKrishna04
 `browser-extension` `firefox-extension` `chrome-extension` `edge-extension` `gemini-ai` `web-novel` `fanfiction` `archiveofourown` `ranobes` `scribblehub` `reading-tracker` `novel-library` `javascript` `manifest-v3` `google-ai` `ai-enhancement` `light-novel` `translation`
 
 > Stats note: Anonymous aggregate usage counters are powered by CFlair Counter and only run after telemetry consent in the Library.
+
+---
+
+Built by [Krishna GSVV](https://vkrishna04.me). Project page: [vkrishna04.me/projects/ranobegemini](https://vkrishna04.me/projects/ranobegemini).
