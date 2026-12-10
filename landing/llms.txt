@@ -1,0 +1,10 @@
+# Ranobe Gemini
+
+> Ranobe Gemini is a local-first browser extension that works as an AI reading companion for web novels and fanfiction.
+
+It improves the readability of machine-translated chapters, summarises long chapters in place and keeps a reading library across several sites. It works with Gemini, any OpenAI-compatible endpoint or a local Ollama model.
+
+## Links
+
+- [Live site](https://ranobe.vkrishna04.me/)
+- [GitHub repository](https://github.com/Life-Experimentalist/RanobeGemini)

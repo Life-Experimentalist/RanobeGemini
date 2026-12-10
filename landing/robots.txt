@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 # Neither of these is a page anyone should land on from a search result.
 # oauth-redirect.html only makes sense as a redirect target mid-sign-in, and
